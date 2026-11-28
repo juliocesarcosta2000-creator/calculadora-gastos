@@ -3,43 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Minha Calculadora de Gastos</title>
+<title>Calculadora de Gastos</title>
 <style>
-body{font-family:Arial;background:#f0f2f5;padding:20px;text-align:center}
-.caixa{background:white;max-width:400px;margin:auto;padding:20px;border-radius:15px;box-shadow:0 0 10px #ccc}
-input,button{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:1px solid #ccc;font-size:16px;box-sizing:border-box}
-button{background:#16a34a;color:white;border:none;font-weight:bold}
-button:active{transform:scale(0.98)}
-.item{display:flex;justify-content:space-between;padding:8px;border-bottom:1px solid #eee}
-.total{font-size:22px;font-weight:bold;margin-top:15px;color:#16a34a}
+body{font-family:Arial;background:#f2f2f2;padding:15px}
+h1{text-align:center}
+.caixa{background:white;padding:15px;border-radius:10px}
+input,select{width:100%;padding:10px;margin:5px 0;border-radius:8px;border:1px solid #ccc;font-size:16px}
+button{width:100%;padding:12px;background:#25D366;color:white;border:none;border-radius:8px;font-size:17px;font-weight:bold}
+.item{display:flex;justify-content:space-between;background:#eee;padding:10px;border-radius:8px;margin-top:8px}
+.badge{font-size:12px;padding:3px 7px;border-radius:10px;color:white}
+.dinheiro{background:#ff9800}
+.cartao{background:#2196F3}
 </style>
 </head>
 <body>
+<h1>💰 Calculadora de Gastos</h1>
 <div class="caixa">
-<h2>💰 Calculadora de Gastos</h2>
-<input id="nome" placeholder="Ex: Mercado">
-<input id="valor" type="number" placeholder="Valor R$ Ex: 50">
+<p><b>Total Gasto: R$ <span id="total">0</span></b></p>
+<p>💵 Dinheiro: R$ <span id="totalDinheiro">0</span> | 💳 Cartão: R$ <span id="totalCartao">0</span></p>
+<input id="nome" placeholder="Nome do Gasto. Ex: Mercado">
+<input id="valor" type="number" placeholder="Valor. Ex: 50">
+<select id="tipo">
+<option value="Dinheiro">💵 Dinheiro</option>
+<option value="Cartão">💳 Cartão</option>
+</select>
 <button onclick="adicionar()">Adicionar Gasto</button>
+<button onclick="limpar()" style="background:#999;margin-top:8px">Limpar Tudo</button>
 <div id="lista"></div>
-<div class="total" id="total">Total: R$ 0,00</div>
-<button onclick="limpar()" style="background:#dc2626">Limpar Tudo</button>
 </div>
 <script>
-let total=0;
+let gastos = JSON.parse(localStorage.getItem('gastos')||'[]');
+function mostrar(){
+let t=0, td=0, tc=0, html='';
+gastos.forEach((g,i)=>{
+t+=g.valor;
+if(g.tipo=='Dinheiro') td+=g.valor; else tc+=g.valor;
+let cor = g.tipo=='Dinheiro'?'dinheiro':'cartao';
+html+=`<div class="item"><span>${g.nome} - R$ ${g.valor} <span class="badge ${cor}">${g.tipo}</span></span><span onclick="apagar(${i})" style="color:red;font-weight:bold"> X </span></div>`;
+});
+document.getElementById('total').innerText=t;
+document.getElementById('totalDinheiro').innerText=td;
+document.getElementById('totalCartao').innerText=tc;
+document.getElementById('lista').innerHTML=html;
+localStorage.setItem('gastos',JSON.stringify(gastos));
+}
 function adicionar(){
 let n=document.getElementById('nome').value;
 let v=parseFloat(document.getElementById('valor').value);
-if(!n||!v){alert('Escreva o nome e o valor!');return;}
-total+=v;
-let d=document.createElement('div');
-d.className='item';
-d.innerHTML='<span>'+n+'</span><b>R$ '+v.toFixed(2).replace('.',',')+'</b>';
-document.getElementById('lista').appendChild(d);
-document.getElementById('total').innerText='Total: R$ '+total.toFixed(2).replace('.',',');
-document.getElementById('nome').value='';
-document.getElementById('valor').value='';
+let t=document.getElementById('tipo').value;
+if(!n||!v){alert('Escreve o nome e o valor!');return;}
+gastos.push({nome:n,valor:v,tipo:t});
+document.getElementById('nome').value='';document.getElementById('valor').value='';
+mostrar();
 }
-function limpar(){total=0;document.getElementById('lista').innerHTML='';document.getElementById('total').innerText='Total: R$ 0,00';}
+function apagar(i){gastos.splice(i,1);mostrar();}
+function limpar(){if(confirm('Apagar tudo?')){gastos=[];mostrar();}}
+mostrar();
 </script>
 </body>
 </html>
