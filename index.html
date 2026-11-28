@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Calculadora de Gastos</title>
+<style>
+body{font-family:Arial;background:#f0f2f5;padding:20px;text-align:center}
+.caixa{background:white;max-width:400px;margin:auto;padding:20px;border-radius:15px;box-shadow:0 0 10px #ccc}
+input,button{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:1px solid #ccc;font-size:16px;box-sizing:border-box}
+button{background:#16a34a;color:white;border:none;font-weight:bold}
+button:active{transform:scale(0.98)}
+.item{display:flex;justify-content:space-between;padding:8px;border-bottom:1px solid #eee}
+.total{font-size:22px;font-weight:bold;margin-top:15px;color:#16a34a}
+</style>
+</head>
+<body>
+<div class="caixa">
+<h2>💰 Calculadora de Gastos</h2>
+<input id="nome" placeholder="Ex: Mercado">
+<input id="valor" type="number" placeholder="Valor R$ Ex: 50">
+<button onclick="adicionar()">Adicionar Gasto</button>
+<div id="lista"></div>
+<div class="total" id="total">Total: R$ 0,00</div>
+<button onclick="limpar()" style="background:#dc2626">Limpar Tudo</button>
+</div>
+<script>
+let total=0;
+function adicionar(){
+let n=document.getElementById('nome').value;
+let v=parseFloat(document.getElementById('valor').value);
+if(!n||!v){alert('Escreva o nome e o valor!');return;}
+total+=v;
+let d=document.createElement('div');
+d.className='item';
+d.innerHTML='<span>'+n+'</span><b>R$ '+v.toFixed(2).replace('.',',')+'</b>';
+document.getElementById('lista').appendChild(d);
+document.getElementById('total').innerText='Total: R$ '+total.toFixed(2).replace('.',',');
+document.getElementById('nome').value='';
+document.getElementById('valor').value='';
+}
+function limpar(){total=0;document.getElementById('lista').innerHTML='';document.getElementById('total').innerText='Total: R$ 0,00';}
+</script>
+</body>
+</html>
