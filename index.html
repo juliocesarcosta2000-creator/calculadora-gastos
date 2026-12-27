@@ -1,64 +1,43 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calculadora de Gastos</title>
+<title>Python L1 au Master</title>
 <style>
-body{font-family:Arial;background:#f2f2f2;padding:15px}
-h1{text-align:center}
-.caixa{background:white;padding:15px;border-radius:10px}
-input,select{width:100%;padding:10px;margin:5px 0;border-radius:8px;border:1px solid #ccc;font-size:16px}
-button{width:100%;padding:12px;background:#25D366;color:white;border:none;border-radius:8px;font-size:17px;font-weight:bold}
-.item{display:flex;justify-content:space-between;background:#eee;padding:10px;border-radius:8px;margin-top:8px}
-.badge{font-size:12px;padding:3px 7px;border-radius:10px;color:white}
-.dinheiro{background:#ff9800}
-.cartao{background:#2196F3}
+body{font-family:Arial,sans-serif;background:#f4f4f4;margin:0;padding:20px}
+h1{color:#1a5276;text-align:center}
+h2{color:#2874a6}
+.carte{background:white;padding:15px;margin:10px 0;border-radius:10px}
+button{background:#2874a6;color:white;border:0;padding:12px;border-radius:8px;width:100%}
 </style>
 </head>
 <body>
-<h1>💰 Calculadora de Gastos</h1>
-<div class="caixa">
-<p><b>Total Gasto: R$ <span id="total">0</span></b></p>
-<p>💵 Dinheiro: R$ <span id="totalDinheiro">0</span> | 💳 Cartão: R$ <span id="totalCartao">0</span></p>
-<input id="nome" placeholder="Nome do Gasto. Ex: Mercado">
-<input id="valor" type="number" placeholder="Valor. Ex: 50">
-<select id="tipo">
-<option value="Dinheiro">💵 Dinheiro</option>
-<option value="Cartão">💳 Cartão</option>
-</select>
-<button onclick="adicionar()">Adicionar Gasto</button>
-<button onclick="limpar()" style="background:#999;margin-top:8px">Limpar Tudo</button>
-<div id="lista"></div>
-</div>
-<script>
-let gastos = JSON.parse(localStorage.getItem('gastos')||'[]');
-function mostrar(){
-let t=0, td=0, tc=0, html='';
-gastos.forEach((g,i)=>{
-t+=g.valor;
-if(g.tipo=='Dinheiro') td+=g.valor; else tc+=g.valor;
-let cor = g.tipo=='Dinheiro'?'dinheiro':'cartao';
-html+=`<div class="item"><span>${g.nome} - R$ ${g.valor} <span class="badge ${cor}">${g.tipo}</span></span><span onclick="apagar(${i})" style="color:red;font-weight:bold"> X </span></div>`;
-});
-document.getElementById('total').innerText=t;
-document.getElementById('totalDinheiro').innerText=td;
-document.getElementById('totalCartao').innerText=tc;
-document.getElementById('lista').innerHTML=html;
-localStorage.setItem('gastos',JSON.stringify(gastos));
-}
-function adicionar(){
-let n=document.getElementById('nome').value;
-let v=parseFloat(document.getElementById('valor').value);
-let t=document.getElementById('tipo').value;
-if(!n||!v){alert('Escreve o nome e o valor!');return;}
-gastos.push({nome:n,valor:v,tipo:t});
-document.getElementById('nome').value='';document.getElementById('valor').value='';
-mostrar();
-}
-function apagar(i){gastos.splice(i,1);mostrar();}
-function limpar(){if(confirm('Apagar tudo?')){gastos=[];mostrar();}}
-mostrar();
-</script>
+<h1>Python : L1 au Master</h1>
+<p style="text-align:center">500 questions pour <h2>L1 - Débutant</h2>
+<div class="carte">1. C'est quoi une variable en Python ?</div>
+<div class="carte">2. Quelle est la différence entre int, float et str ?</div>
+<div class="carte">3. Comment afficher un texte avec print() ?</div>
+<div class="carte">4. Comment demander une saisie avec input() ?</div>
+<div class="carte">5. Pourquoi input() renvoie toujours un texte ?</div>
+<div class="carte">6. Comment convertir un texte en nombre avec int() ?</div>
+<div class="carte">7. C'est quoi une condition if ?</div>
+<div class="carte">8. Quelle est la différence entre = et == ?</div>
+<div class="carte">9. Comment utiliser else ?</div>
+<div class="carte">10. Comment utiliser elif ?</div><div class="carte">11. C'est quoi une boucle for ?</div>
+<div class="carte">12. C'est quoi une boucle while ?</div>
+<div class="carte">13. Quand utiliser for plutôt que while ?</div>
+<div class="carte">14. À quoi sert range() ?</div>
+<div class="carte">15. Comment créer une liste ?</div>
+<div class="carte">16. Comment accéder au premier élément d'une liste ?</div>
+<div class="carte">17. Pourquoi les indices commencent à 0 ?</div>
+<div class="carte">18. Comment ajouter un élément avec append() ?</div>
+<div class="carte">19. Comment supprimer un élément d'une liste ?</div>
+<div class="carte">20. Comment connaître la longueur avec len() ?</div><div class="carte">21. C'est quoi un tuple ?</div>
+<div class="carte">22. Quelle est la différence entre liste et tuple ?</div>
+<div class="carte">23. C'est quoi un dictionnaire ?</div>
+<div class="carte">24. Comment accéder à une valeur dans un dictionnaire ?</div>
+<div class="carte">25. C'est quoi une fonction ?</div>
+<button onclick="alert('Bravo ! Continue comme ça')">J'ai terminé</button>
 </body>
 </html>
