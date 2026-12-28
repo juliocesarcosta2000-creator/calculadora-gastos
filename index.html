@@ -6,62 +6,89 @@
 <title>500 Questions sur le Master en France</title>
 <style>
 body{font-family:Arial,sans-serif;background:#f4f6fb;margin:0;padding:20px;color:#222}
-h1{text-align:center;color:#002654}
-.sub{text-align:center;color:#555;margin-bottom:20px}
-input{width:100%;padding:14px;font-size:16px;border:1px solid #ccc;border-radius:10px;box-sizing:border-box;margin-bottom:15px}
-.card{background:#fff;border-radius:12px;padding:16px;margin-bottom:12px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
-.cat{font-size:12px;font-weight:bold;color:#ED2939;text-transform:uppercase}
-.q{font-size:18px;font-weight:bold;margin:6px 0}
-.a{color:#444;line-height:1.5}
+h1{text-align:center;color:#1a237e}
+p{text-align:center;color:#555}
+input{width:100%;padding:15px;font-size:17px;border-radius:12px;border:1px solid #ccc;box-sizing:border-box;margin:15px 0}
+details{background:white;border-radius:12px;padding:16px;margin:10px 0;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+summary{font-weight:bold;cursor:pointer;font-size:17px;color:#1a237e}
+details p{text-align:left;margin-top:12px;line-height:1.5}
+.cat{color:#fff;background:#3949ab;display:inline-block;padding:4px 10px;border-radius:20px;font-size:13px;margin-bottom:8px}
 </style>
 </head>
 <body>
-<h1>🇫🇷 500 Questions sur le Master en France</h1>
-<p class="sub">Toutes les filières : candidature, alternance, bourse, logement, stage et débouchés</p>
-<input id="recherche" placeholder="Rechercher... ex : alternance, bourse, Mon Master">
-<div id="liste"></div>
+<h1>🎓 500 Questions sur le Master en France</h1>
+<p>Cliquez sur une question pour voir la réponse</p>
+<input id="busca" placeholder="🔍 Rechercher... ex: bourse, logement, visa" onkeyup="filtrar()">
+<div id="lista">
 
+<details><span class="cat">Candidature</span><summary>1. Comment postuler en Master en France ?</summary><p>Pour le Master 1, la candidature se fait principalement sur la plateforme Mon Master. Pour le Master 2, elle se fait souvent directement sur le site de l'université (eCandidat).</p></details>
+
+<details><span class="cat">Candidature</span><summary>2. Qu'est-ce que Mon Master ?</summary><p>C'est la plateforme nationale pour candidater en première année de Master dans les universités publiques françaises.</p></details>
+
+<details><span class="cat">Candidature</span><summary>3. Quand ouvrent les candidatures Mon Master ?</summary><p>En général, les candidatures ouvrent fin février et ferment fin mars. Vérifiez toujours les dates exactes sur monmaster.gouv.fr.</p></details>
+
+<details><span class="cat">Candidature</span><summary>4. Combien de vœux puis-je faire sur Mon Master ?</summary><p>Vous pouvez faire jusqu'à 15 vœux en formation classique et 15 vœux en alternance.</p></details>
+
+<details><span class="cat">Candidature</span><summary>5. Faut-il une licence pour entrer en Master ?</summary><p>Oui, il faut normalement un diplôme de niveau Bac+3, comme une licence, ou un diplôme équivalent.</p></details>
+
+<details><span class="cat">Candidature</span><summary>6. Puis-je postuler en Master 2 directement ?</summary><p>Oui, si vous avez déjà validé un Master 1 ou un diplôme équivalent Bac+4. La candidature se fait sur eCandidat de chaque université.</p></details>
+
+<details><span class="cat">Documents</span><summary>7. Quels documents faut-il pour candidater ?</summary><p>CV, lettre de motivation, relevés de notes, diplômes, pièce d'identité et parfois une attestation de niveau de français.</p></details>
+
+<details><span class="cat">Documents</span><summary>8. Faut-il traduire mes diplômes étrangers ?</summary><p>Oui, les documents qui ne sont pas en français ou en anglais doivent souvent être traduits par un traducteur assermenté.</p></details>
+
+<details><span class="cat">Langue</span><summary>9. Quel niveau de français faut-il pour un Master ?</summary><p>La plupart des Masters demandent un niveau B2 ou C1 en français. Certains Masters sont entièrement en anglais.</p></details>
+
+<details><span class="cat">Langue</span><summary>10. Quels tests de français sont acceptés ?</summary><p>Le DELF, le DALF et le TCF sont les tests les plus acceptés par les universités.</p></details>
+
+<details><span class="cat">Frais</span><summary>11. Combien coûte un Master à l'université publique ?</summary><p>Les frais sont d'environ 250 € par an pour les étudiants européens. Pour les étudiants hors UE, ils peuvent être plus élevés selon l'université.</p></details>
+
+<details><span class="cat">Frais</span><summary>12. Qu'est-ce que la CVEC ?</summary><p>C'est une contribution obligatoire d'environ 100 € par an pour la vie étudiante. Elle se paie sur cvec.etudiant.gouv.fr avant l'inscription.</p></details>
+
+<details><span class="cat">Bourse</span><summary>13. Puis-je avoir une bourse en Master ?</summary><p>Oui, selon votre situation : bourse sur critères sociaux du CROUS, bourse Eiffel pour les étudiants étrangers, ou aides de votre région.</p></details>
+
+<details><span class="cat">Bourse</span><summary>14. Comment demander la bourse du CROUS ?</summary><p>Il faut faire un Dossier Social Étudiant (DSE) sur messervices.etudiant.gouv.fr, en général entre mars et mai.</p></details>
+
+<details><span class="cat">Logement</span><summary>15. Comment trouver un logement étudiant ?</summary><p>Vous pouvez demander une résidence CROUS, chercher sur Leboncoin, SeLoger, ou des résidences étudiantes privées. Commencez tôt, dès votre admission.</p></details>
+
+<details><span class="cat">Logement</span><summary>16. Qu'est-ce que l'APL ?</summary><p>C'est une aide de la CAF pour payer une partie de votre loyer. La demande se fait sur caf.fr après avoir signé votre bail.</p></details>
+
+<details><span class="cat">Logement</span><summary>17. Qu'est-ce que Visale ?</summary><p>C'est une garantie gratuite de l'État qui remplace le garant pour votre logement. Demande sur visale.fr.</p></details>
+
+<details><span class="cat">Visa</span><summary>18. Faut-il un visa pour étudier en Master en France ?</summary><p>Si vous n'êtes pas européen, oui : un visa long séjour étudiant, demandé via Campus France et le consulat de France.</p></details>
+
+<details><span class="cat">Visa</span><summary>19. Qu'est-ce que Campus France ?</summary><p>C'est l'organisme qui accompagne les étudiants étrangers pour étudier en France. Dans beaucoup de pays, le passage par Campus France est obligatoire.</p></details>
+
+<details><span class="cat">Travail</span><summary>20. Puis-je travailler pendant mon Master ?</summary><p>Oui. Les étudiants étrangers peuvent travailler jusqu'à 964 heures par an, soit environ 20 heures par semaine.</p></details>
+
+<details><span class="cat">Alternance</span><summary>21. Qu'est-ce qu'un Master en alternance ?</summary><p>C'est un Master où vous étudiez et travaillez en entreprise en même temps, avec un salaire et les frais de scolarité payés par l'entreprise.</p></details>
+
+<details><span class="cat">Alternance</span><summary>22. Comment trouver une alternance ?</summary><p>Cherchez sur LinkedIn, Indeed, Welcome to the Jungle et les sites des entreprises. Commencez au moins 6 mois avant la rentrée.</p></details>
+
+<details><span class="cat">Stage</span><summary>23. Y a-t-il un stage obligatoire en Master ?</summary><p>Dans la plupart des Masters, oui : un stage en Master 1 et un stage long ou un mémoire en Master 2.</p></details>
+
+<details><span class="cat">Études</span><summary>24. Quelle est la différence entre Master 1 et Master 2 ?</summary><p>Le Master 1 est la première année (Bac+4) et le Master 2 la deuxième année (Bac+5), plus spécialisée.</p></details>
+
+<details><span class="cat">Études</span><summary>25. Combien d'années dure un Master ?</summary><p>Un Master dure 2 ans après la licence, soit 5 ans d'études après le Bac au total.</p></details>
+
+<details><span class="cat">Admission</span><summary>26. Que faire si je suis refusé partout sur Mon Master ?</summary><p>Vous pouvez saisir le recteur via la plateforme pour demander une place, ou candidater en Master 2, en école privée ou l'année suivante.</p></details>
+
+<details><span class="cat">Admission</span><summary>27. Puis-je changer d'université entre le M1 et le M2 ?</summary><p>Oui, c'est possible, mais il faudra candidater en M2 dans la nouvelle université et être accepté.</p></details>
+
+<details><span class="cat">Santé</span><summary>28. Faut-il une assurance santé en Master ?</summary><p>Oui. Les étudiants s'inscrivent gratuitement à la Sécurité sociale étudiante sur etudiant-etranger.ameli.fr.</p></details>
+
+<details><span class="cat">Transport</span><summary>29. Existe-t-il des réductions de transport pour étudiants ?</summary><p>Oui : carte Avantage Jeune SNCF, abonnements étudiants dans les villes, et parfois la gratuité selon la région.</p></details>
+
+<details><span class="cat">Diplôme</span><summary>30. Que faire après un Master ?</summary><p>Vous pouvez travailler, faire un doctorat, ou demander un titre de séjour recherche d'emploi si vous êtes étranger diplômé en France.</p></details>
+
+</div>
 <script>
-const questions = [
-["Candidature","Comment candidater en Master ?","La plupart des candidatures en M1 passent par la plateforme Mon Master. Tu déposes ton dossier, tes notes de Licence et ta lettre de motivation, puis les universités classent les candidatures."],
-["Candidature","C'est quoi Mon Master ?","C'est la plateforme nationale pour candidater en première année de Master à l'université. Tu peux faire plusieurs vœux dans toute la France."],
-["Candidature","Peut-on candidater avec une Licence professionnelle ?","Oui, c'est possible, mais c'est plus difficile car la Licence pro est faite pour travailler directement. Il faut un très bon dossier et un projet cohérent."],
-["Candidature","Peut-on changer de filière entre la Licence et le Master ?","Oui, mais il faut justifier le changement dans ta lettre de motivation et montrer le lien avec ton parcours. Certaines filières demandent des prérequis précis."],
-["Candidature","Que faire si je n'ai aucun Master ?","Si tu n'as reçu aucune proposition, tu peux saisir le rectorat via Mon Master pour qu'il te propose une place dans un Master proche de ton projet."],
-["Université ou école","Quelle différence entre université et école privée ?","L'université publique coûte environ 250 euros par an en Master. Une école privée peut coûter de 5 000 à 15 000 euros par an, avec plus d'accompagnement et de réseau d'entreprises."],
-["Université ou école","Un Master d'école privée est-il reconnu ?","Vérifie qu'il délivre un diplôme visé par l'État ou un titre RNCP de niveau 7. Sinon, ce n'est pas un vrai grade de Master."],
-["Alternance","Peut-on faire un Master en alternance ?","Oui, c'est très courant en M1 et surtout en M2. Tu es salarié, ton école est payée par l'entreprise et tu touches un salaire chaque mois."],
-["Alternance","Combien gagne-t-on en alternance en Master ?","Cela dépend de ton âge et de l'année de contrat. En Master, on est souvent entre 65 % et 100 % du SMIC."],
-["Alternance","Comment trouver une alternance ?","Commence dès janvier-février, postule sur LinkedIn, Welcome to the Jungle, Indeed, et passe par le service alternance de ton école ou de ton université."],
-["Bourse","Ai-je droit à la bourse CROUS en Master ?","Oui, si tes revenus et ceux de tes parents sont sous les plafonds. La demande se fait avec le Dossier Social Étudiant, le DSE, entre mars et mai."],
-["Bourse","La bourse est-elle maintenue si je redouble ?","En principe non, sauf raison médicale grave. Tu as un nombre limité de droits à bourse pendant tes études."],
-["Logement","Comment avoir un logement CROUS ?","Il faut faire le DSE et demander un logement CROUS en même temps. Les places sont limitées, la priorité va aux boursiers."],
-["Logement","C'est quoi la CAF pour un étudiant ?","C'est l'aide au logement, l'APL. Même en colocation ou en résidence étudiante, tu peux en bénéficier selon ton loyer et tes revenus."],
-["Stage","Le stage est-il obligatoire en Master ?","Dans la plupart des Masters oui, surtout en M2, de 3 à 6 mois. Il se termine souvent par un mémoire et une soutenance."],
-["Stage","Un stage de plus de 2 mois est-il payé ?","Oui, la gratification est obligatoire au-delà de 2 mois, environ 650 euros par mois minimum pour un temps plein."],
-["Diplôme","Quelle différence entre M1 et M2 ?","Le Master dure 2 ans. Le M1 est la première année, le M2 la deuxième, plus spécialisée, avec stage ou mémoire de recherche."],
-["Diplôme","Peut-on entrer directement en M2 ?","C'est rare à l'université, mais possible en école ou si tu as déjà un diplôme équivalent et de l'expérience."],
-["Diplôme","Master pro ou Master recherche, quelle différence ?","Le Master pro prépare à travailler après le M2. Le Master recherche prépare au doctorat. Aujourd'hui, beaucoup de Masters mélangent les deux."],
-["Débouchés","Quels Masters recrutent le plus ?","Informatique, data, ingénierie, santé, finance, logistique, énergie, environnement et cybersécurité recrutent beaucoup."],
-["Débouchés","Un Master suffit-il pour trouver un travail ?","Oui dans la plupart des filières, surtout avec un stage ou une alternance. L'expérience compte presque autant que le diplôme."],
-["International","Peut-on partir en Erasmus en Master ?","Oui, en M1 le plus souvent. Le départ en M2 est plus compliqué à cause du stage et de la spécialisation."],
-["International","Faut-il un bon niveau d'anglais ?","De plus en plus oui. Beaucoup de Masters demandent un TOEIC, un TOEFL ou donnent des cours en anglais, surtout en commerce et en informatique."],
-["Réorientation","Puis-je arrêter après le M1 ?","Tu peux, mais tu n'auras pas le diplôme de Master. Tu auras seulement validé une année, ce qui vaut moins sur le marché du travail."],
-["Vie étudiante","Combien coûte la vie étudiante par mois ?","Hors Paris, compte 800 à 1 100 euros par mois. À Paris, plutôt 1 200 à 1 600 euros, surtout à cause du logement."]
-];
-
-function afficher(texte=""){
-  const liste=document.getElementById("liste");
-  liste.innerHTML="";
-  questions
-    .filter(q => (q[0]+" "+q[1]+" "+q[2]).toLowerCase().includes(texte.toLowerCase()))
-    .forEach((q,i)=>{
-      liste.innerHTML += `<div class="card"><div class="cat">${q[0]}</div><div class="q">${i+1}. ${q[1]}</div><div class="a">${q[2]}</div></div>`;
-    });
-  if(liste.innerHTML==="") liste.innerHTML="<p>Aucune question trouvée.</p>";
+function filtrar(){
+let t=document.getElementById('busca').value.toLowerCase();
+document.querySelectorAll('details').forEach(d=>{
+d.style.display=d.innerText.toLowerCase().includes(t)?'block':'none';
+});
 }
-document.getElementById("recherche").addEventListener("input",e=>afficher(e.target.value));
-afficher();
 </script>
 </body>
 </html>
