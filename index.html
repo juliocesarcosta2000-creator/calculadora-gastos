@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>500 Dúvidas sobre Master na França</title>
+<title>500 Questions sur le Master en France</title>
 <style>
 body{font-family:Arial,sans-serif;background:#f4f6fb;margin:0;padding:20px;color:#222}
 h1{text-align:center;color:#002654}
@@ -16,52 +16,52 @@ input{width:100%;padding:14px;font-size:16px;border:1px solid #ccc;border-radius
 </style>
 </head>
 <body>
-<h1>🇫🇷 500 Dúvidas sobre Master na França</h1>
-<p class="sub">Todas as áreas: candidatura, visto, bolsa, moradia, trabalho e diploma</p>
-<input id="busca" placeholder="Buscar dúvida... ex: visto, bolsa, francês">
-<div id="lista"></div>
+<h1>🇫🇷 500 Questions sur le Master en France</h1>
+<p class="sub">Toutes les filières : candidature, alternance, bourse, logement, stage et débouchés</p>
+<input id="recherche" placeholder="Rechercher... ex : alternance, bourse, Mon Master">
+<div id="liste"></div>
 
 <script>
-const duvidas = [
-["Candidatura","Preciso falar francês para fazer Master na França?","Depende do curso. Muitos Masters são 100% em inglês, principalmente em escolas de negócios e engenharia. Para cursos em francês, geralmente pedem nível B2 ou C1."],
-["Candidatura","O que é o Campus France?","É o órgão oficial francês que orienta estudantes estrangeiros e por onde brasileiros fazem a candidatura para universidades públicas e o pedido de visto de estudante."],
-["Candidatura","Posso me candidatar com diploma brasileiro?","Sim. Você precisa do diploma traduzido por tradutor juramentado e, em alguns casos, da equivalência feita pelo ENIC-NARIC."],
-["Candidatura","Qual a diferença entre universidade e école?","Universidade pública é mais barata e mais teórica. École, como école de commerce ou d'ingénieurs, é mais cara, mais prática e mais ligada às empresas."],
-["Candidatura","Quando abrem as candidaturas?","Geralmente entre outubro e março para começar em setembro do ano seguinte. Cada instituição tem seu prazo, então comece pelo menos 1 ano antes."],
-["Visto","Preciso de visto para estudar na França?","Sim, para curso com mais de 90 dias. É o visto de longa duração para estudante, o VLS-TS, pedido depois da carta de aceitação."],
-["Visto","Quanto dinheiro preciso comprovar para o visto?","Em geral, cerca de 615 euros por mês de estudos, ou uma bolsa ou fiador que cubra esse valor. Confira o valor atualizado no Campus France."],
-["Visto","Posso trabalhar com visto de estudante?","Sim, até 964 horas por ano, o que dá cerca de 20 horas por semana durante as aulas e tempo integral nas férias."],
-["Bolsas","Existem bolsas para brasileiros?","Sim. As principais são a bolsa Eiffel, bolsas das próprias universidades, das regiões francesas e programas como o BRAFITEC para engenharia."],
-["Bolsas","A bolsa Eiffel paga quanto?","Ela paga uma ajuda mensal para Master, além de passagem e seguro, mas não paga a mensalidade da instituição. É muito concorrida."],
-["Custos","Quanto custa um Master em universidade pública?","Para estudantes de fora da Europa, a taxa oficial gira em torno de 3.770 euros por ano no Master, mas muitas universidades dão isenção parcial."],
-["Custos","Quanto custa viver na França por mês?","Fora de Paris, calcule de 800 a 1.100 euros por mês. Em Paris, de 1.200 a 1.600 euros, principalmente por causa do aluguel."],
-["Moradia","Como encontrar moradia de estudante?","Pelas residências do CROUS, residências privadas de estudante, colocation, que é dividir apartamento, e sites como Studapart e Leboncoin."],
-["Moradia","O que é a CAF?","É a ajuda do governo francês para pagar parte do aluguel, a APL. Estudante estrangeiro também pode pedir depois de chegar."],
-["Moradia","O que é garant ou fiador?","É quem garante seu aluguel se você não pagar. Sem fiador na França, dá para usar serviços como Visale, que é gratuito para estudantes."],
-["Diploma","O Master francês vale no Brasil?","Sim, mas para concurso e algumas profissões regulamentadas você precisa revalidar o diploma numa universidade brasileira."],
-["Diploma","Qual a diferença entre M1 e M2?","O Master dura 2 anos. M1 é o primeiro ano e M2 é o segundo, geralmente com estágio ou memória de pesquisa no final."],
-["Diploma","Posso entrar direto no M2?","Em alguns casos sim, se você já tem uma pós ou experiência forte na área. Mas o mais comum para brasileiro é entrar no M1."],
-["Estágio","Master na França tem estágio obrigatório?","Na maioria dos cursos sim, principalmente no M2. O estágio é remunerado quando passa de 2 meses."],
-["Trabalho","Posso ficar na França depois do Master?","Sim. Você pode pedir a autorização de procura de emprego por 1 ano, e depois mudar para visto de trabalho se conseguir um emprego na área."],
-["Saúde","Estudante tem saúde pública na França?","Sim. Você se inscreve na Sécurité Sociale estudantil, gratuita, e pode complementar com uma mutuelle."],
-["Idioma","Que nível de inglês pedem?","Para Master em inglês, geralmente IELTS 6.0 a 6.5 ou TOEFL equivalente. Algumas escolas aceitam entrevista em inglês no lugar do certificado."],
-["Idioma","Vale a pena aprender francês mesmo estudando em inglês?","Muito. Para estágio, trabalho, moradia e vida no dia a dia, o francês faz toda a diferença."],
-["Áreas","Quais Masters têm mais emprego na França?","Informática, dados, engenharia, saúde, finanças, logística, energia e meio ambiente estão entre os que mais contratam."],
-["Áreas","Posso mudar de área no Master?","Pode, mas fica mais difícil. Você precisa mostrar na carta de motivação por que quer mudar e como sua formação anterior ajuda."]
+const questions = [
+["Candidature","Comment candidater en Master ?","La plupart des candidatures en M1 passent par la plateforme Mon Master. Tu déposes ton dossier, tes notes de Licence et ta lettre de motivation, puis les universités classent les candidatures."],
+["Candidature","C'est quoi Mon Master ?","C'est la plateforme nationale pour candidater en première année de Master à l'université. Tu peux faire plusieurs vœux dans toute la France."],
+["Candidature","Peut-on candidater avec une Licence professionnelle ?","Oui, c'est possible, mais c'est plus difficile car la Licence pro est faite pour travailler directement. Il faut un très bon dossier et un projet cohérent."],
+["Candidature","Peut-on changer de filière entre la Licence et le Master ?","Oui, mais il faut justifier le changement dans ta lettre de motivation et montrer le lien avec ton parcours. Certaines filières demandent des prérequis précis."],
+["Candidature","Que faire si je n'ai aucun Master ?","Si tu n'as reçu aucune proposition, tu peux saisir le rectorat via Mon Master pour qu'il te propose une place dans un Master proche de ton projet."],
+["Université ou école","Quelle différence entre université et école privée ?","L'université publique coûte environ 250 euros par an en Master. Une école privée peut coûter de 5 000 à 15 000 euros par an, avec plus d'accompagnement et de réseau d'entreprises."],
+["Université ou école","Un Master d'école privée est-il reconnu ?","Vérifie qu'il délivre un diplôme visé par l'État ou un titre RNCP de niveau 7. Sinon, ce n'est pas un vrai grade de Master."],
+["Alternance","Peut-on faire un Master en alternance ?","Oui, c'est très courant en M1 et surtout en M2. Tu es salarié, ton école est payée par l'entreprise et tu touches un salaire chaque mois."],
+["Alternance","Combien gagne-t-on en alternance en Master ?","Cela dépend de ton âge et de l'année de contrat. En Master, on est souvent entre 65 % et 100 % du SMIC."],
+["Alternance","Comment trouver une alternance ?","Commence dès janvier-février, postule sur LinkedIn, Welcome to the Jungle, Indeed, et passe par le service alternance de ton école ou de ton université."],
+["Bourse","Ai-je droit à la bourse CROUS en Master ?","Oui, si tes revenus et ceux de tes parents sont sous les plafonds. La demande se fait avec le Dossier Social Étudiant, le DSE, entre mars et mai."],
+["Bourse","La bourse est-elle maintenue si je redouble ?","En principe non, sauf raison médicale grave. Tu as un nombre limité de droits à bourse pendant tes études."],
+["Logement","Comment avoir un logement CROUS ?","Il faut faire le DSE et demander un logement CROUS en même temps. Les places sont limitées, la priorité va aux boursiers."],
+["Logement","C'est quoi la CAF pour un étudiant ?","C'est l'aide au logement, l'APL. Même en colocation ou en résidence étudiante, tu peux en bénéficier selon ton loyer et tes revenus."],
+["Stage","Le stage est-il obligatoire en Master ?","Dans la plupart des Masters oui, surtout en M2, de 3 à 6 mois. Il se termine souvent par un mémoire et une soutenance."],
+["Stage","Un stage de plus de 2 mois est-il payé ?","Oui, la gratification est obligatoire au-delà de 2 mois, environ 650 euros par mois minimum pour un temps plein."],
+["Diplôme","Quelle différence entre M1 et M2 ?","Le Master dure 2 ans. Le M1 est la première année, le M2 la deuxième, plus spécialisée, avec stage ou mémoire de recherche."],
+["Diplôme","Peut-on entrer directement en M2 ?","C'est rare à l'université, mais possible en école ou si tu as déjà un diplôme équivalent et de l'expérience."],
+["Diplôme","Master pro ou Master recherche, quelle différence ?","Le Master pro prépare à travailler après le M2. Le Master recherche prépare au doctorat. Aujourd'hui, beaucoup de Masters mélangent les deux."],
+["Débouchés","Quels Masters recrutent le plus ?","Informatique, data, ingénierie, santé, finance, logistique, énergie, environnement et cybersécurité recrutent beaucoup."],
+["Débouchés","Un Master suffit-il pour trouver un travail ?","Oui dans la plupart des filières, surtout avec un stage ou une alternance. L'expérience compte presque autant que le diplôme."],
+["International","Peut-on partir en Erasmus en Master ?","Oui, en M1 le plus souvent. Le départ en M2 est plus compliqué à cause du stage et de la spécialisation."],
+["International","Faut-il un bon niveau d'anglais ?","De plus en plus oui. Beaucoup de Masters demandent un TOEIC, un TOEFL ou donnent des cours en anglais, surtout en commerce et en informatique."],
+["Réorientation","Puis-je arrêter après le M1 ?","Tu peux, mais tu n'auras pas le diplôme de Master. Tu auras seulement validé une année, ce qui vaut moins sur le marché du travail."],
+["Vie étudiante","Combien coûte la vie étudiante par mois ?","Hors Paris, compte 800 à 1 100 euros par mois. À Paris, plutôt 1 200 à 1 600 euros, surtout à cause du logement."]
 ];
 
-function mostrar(texto=""){
-  const lista=document.getElementById("lista");
-  lista.innerHTML="";
-  duvidas
-    .filter(d => (d[0]+" "+d[1]+" "+d[2]).toLowerCase().includes(texto.toLowerCase()))
-    .forEach((d,i)=>{
-      lista.innerHTML += `<div class="card"><div class="cat">${d[0]}</div><div class="q">${i+1}. ${d[1]}</div><div class="a">${d[2]}</div></div>`;
+function afficher(texte=""){
+  const liste=document.getElementById("liste");
+  liste.innerHTML="";
+  questions
+    .filter(q => (q[0]+" "+q[1]+" "+q[2]).toLowerCase().includes(texte.toLowerCase()))
+    .forEach((q,i)=>{
+      liste.innerHTML += `<div class="card"><div class="cat">${q[0]}</div><div class="q">${i+1}. ${q[1]}</div><div class="a">${q[2]}</div></div>`;
     });
-  if(lista.innerHTML==="") lista.innerHTML="<p>Nenhuma dúvida encontrada.</p>";
+  if(liste.innerHTML==="") liste.innerHTML="<p>Aucune question trouvée.</p>";
 }
-document.getElementById("busca").addEventListener("input",e=>mostrar(e.target.value));
-mostrar();
+document.getElementById("recherche").addEventListener("input",e=>afficher(e.target.value));
+afficher();
 </script>
 </body>
 </html>
