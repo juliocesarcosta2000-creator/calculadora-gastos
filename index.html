@@ -1,43 +1,70 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="pt">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Python L1 au Master</title>
+<title>500 Dúvidas de Python</title>
 <style>
-body{font-family:Arial,sans-serif;background:#f4f4f4;margin:0;padding:20px}
-h1{color:#1a5276;text-align:center}
-h2{color:#2874a6}
-.carte{background:white;padding:15px;margin:10px 0;border-radius:10px}
-button{background:#2874a6;color:white;border:0;padding:12px;border-radius:8px;width:100%}
+body{font-family:Arial,sans-serif;margin:20px;line-height:1.6}
+h1{color:#1a5fb4}
+.duvida{border:1px solid #ccc;border-radius:8px;padding:12px;margin:12px 0}
+.pergunta{font-weight:bold}
+code{background:#eee;padding:2px 5px}
 </style>
 </head>
 <body>
-<h1>Python : L1 au Master</h1>
-<p style="text-align:center">500 questions pour <h2>L1 - Débutant</h2>
-<div class="carte">1. C'est quoi une variable en Python ?</div>
-<div class="carte">2. Quelle est la différence entre int, float et str ?</div>
-<div class="carte">3. Comment afficher un texte avec print() ?</div>
-<div class="carte">4. Comment demander une saisie avec input() ?</div>
-<div class="carte">5. Pourquoi input() renvoie toujours un texte ?</div>
-<div class="carte">6. Comment convertir un texte en nombre avec int() ?</div>
-<div class="carte">7. C'est quoi une condition if ?</div>
-<div class="carte">8. Quelle est la différence entre = et == ?</div>
-<div class="carte">9. Comment utiliser else ?</div>
-<div class="carte">10. Comment utiliser elif ?</div><div class="carte">11. C'est quoi une boucle for ?</div>
-<div class="carte">12. C'est quoi une boucle while ?</div>
-<div class="carte">13. Quand utiliser for plutôt que while ?</div>
-<div class="carte">14. À quoi sert range() ?</div>
-<div class="carte">15. Comment créer une liste ?</div>
-<div class="carte">16. Comment accéder au premier élément d'une liste ?</div>
-<div class="carte">17. Pourquoi les indices commencent à 0 ?</div>
-<div class="carte">18. Comment ajouter un élément avec append() ?</div>
-<div class="carte">19. Comment supprimer un élément d'une liste ?</div>
-<div class="carte">20. Comment connaître la longueur avec len() ?</div><div class="carte">21. C'est quoi un tuple ?</div>
-<div class="carte">22. Quelle est la différence entre liste et tuple ?</div>
-<div class="carte">23. C'est quoi un dictionnaire ?</div>
-<div class="carte">24. Comment accéder à une valeur dans un dictionnaire ?</div>
-<div class="carte">25. C'est quoi une fonction ?</div>
-<button onclick="alert('Bravo ! Continue comme ça')">J'ai terminé</button>
+<h1>500 Dúvidas de Python</h1>
+<p>Do L1 ao Master, uma dúvida de cada vez.</p>
+
+<div class="duvida">
+<p class="pergunta">1. Como mostrar um texto na tela?</p>
+<p>Use <code>print("Olá")</code></p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">2. Como criar uma variável?</p>
+<p>Escreva o nome, o sinal de igual e o valor: <code>idade = 69</code></p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">3. Qual a diferença entre texto e número?</p>
+<p>Texto vai entre aspas: <code>"69"</code>. Número vai sem aspas: <code>69</code>.</p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">4. Como pedir algo para o usuário digitar?</p>
+<p>Use <code>nome = input("Seu nome: ")</code></p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">5. Como fazer uma conta?</p>
+<p>Use os sinais: <code>+ - * /</code>. Exemplo: <code>print(2 + 3)</code></p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">6. O que é uma lista?</p>
+<p>É vários valores juntos: <code>frutas = ["maçã", "banana"]</code></p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">7. Como repetir algo várias vezes?</p>
+<p>Use o <code>for</code>: <code>for i in range(5): print(i)</code></p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">8. Como fazer uma escolha no programa?</p>
+<p>Use o <code>if</code>: <code>if idade &gt;= 18: print("Adulto")</code></p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">9. O que é uma função?</p>
+<p>É um bloco de código com nome, que você pode usar de novo: <code>def ola(): print("Olá")</code></p>
+</div>
+
+<div class="duvida">
+<p class="pergunta">10. Por que dá erro de indentação?</p>
+<p>Porque faltou o espaço no começo da linha depois de <code>:</code>. O Python usa esse espaço para organizar o código.</p>
+</div>
+
 </body>
 </html>
